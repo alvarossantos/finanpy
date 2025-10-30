@@ -124,15 +124,15 @@
 
 **Subtarefas**:
 
-- [ ] 0.7.1: Inicializar repositório Git: `git init`
-- [ ] 0.7.2: Verificar que .gitignore está configurado corretamente
-- [ ] 0.7.3: Adicionar arquivos: `git add .`
-- [ ] 0.7.4: Fazer commit inicial: `git commit -m "Initial project setup"`
-- [ ] 0.7.5: Criar arquivo README.md com informações básicas do projeto
+- [X] 0.7.1: Inicializar repositório Git: `git init`
+- [X] 0.7.2: Verificar que .gitignore está configurado corretamente
+- [X] 0.7.3: Adicionar arquivos: `git add .`
+- [X] 0.7.4: Fazer commit inicial: `git commit -m "Initial project setup"`
+- [X] 0.7.5: Criar arquivo README.md com informações básicas do projeto
 
 ---
 
-### Sprint 1: Autenticação e Sistema de Usuários
+### Sprint 1: Autenticação e Sistema de Usuários [X]
 
 #### Tarefa 1.1: Model de Usuário Customizado
 
@@ -140,16 +140,16 @@
 
 **Subtarefas**:
 
-- [ ] 1.1.1: Abrir arquivo `users/models.py`
-- [ ] 1.1.2: Importar AbstractUser e models do Django
-- [ ] 1.1.3: Criar classe CustomUser herdando de AbstractUser
-- [ ] 1.1.4: Definir campo email como único: `email = models.EmailField(unique=True)`
-- [ ] 1.1.5: Definir USERNAME_FIELD = 'email'
-- [ ] 1.1.6: Definir REQUIRED_FIELDS = []
-- [ ] 1.1.7: Adicionar campos created_at e updated_at
-- [ ] 1.1.8: Adicionar método __str__ retornando email
-- [ ] 1.1.9: Configurar AUTH_USER_MODEL = 'users.CustomUser' no settings.py
-- [ ] Tarefa 1.1 concluída
+- [X] 1.1.1: Abrir arquivo `users/models.py`
+- [X] 1.1.2: Importar AbstractUser e models do Django
+- [X] 1.1.3: Criar classe CustomUser herdando de AbstractUser
+- [X] 1.1.4: Definir campo email como único: `email = models.EmailField(unique=True)`
+- [X] 1.1.5: Definir USERNAME_FIELD = 'email'
+- [X] 1.1.6: Definir REQUIRED_FIELDS = []
+- [X] 1.1.7: Adicionar campos created_at e updated_at
+- [X] 1.1.8: Adicionar método __str__ retornando email
+- [X] 1.1.9: Configurar AUTH_USER_MODEL = 'users.CustomUser' no settings.py
+- [X] Tarefa 1.1 concluída
 
 #### Tarefa 1.2: Configuração do Admin para CustomUser
 
@@ -157,14 +157,14 @@
 
 **Subtarefas**:
 
-- [ ] 1.2.1: Abrir arquivo `users/admin.py`
-- [ ] 1.2.2: Importar UserAdmin do Django
-- [ ] 1.2.3: Importar CustomUser model
-- [ ] 1.2.4: Criar classe CustomUserAdmin herdando de UserAdmin
-- [ ] 1.2.5: Configurar list_display com email, is_staff, is_active, date_joined
-- [ ] 1.2.6: Configurar ordering = ['email']
-- [ ] 1.2.7: Registrar CustomUser com CustomUserAdmin
-- [ ] Tarefa 1.2 concluída
+- [X] 1.2.1: Abrir arquivo `users/admin.py`
+- [X] 1.2.2: Importar UserAdmin do Django
+- [X] 1.2.3: Importar CustomUser model
+- [X] 1.2.4: Criar classe CustomUserAdmin herdando de UserAdmin
+- [X] 1.2.5: Configurar list_display com email, is_staff, is_active, date_joined
+- [X] 1.2.6: Configurar ordering = ['email']
+- [X] 1.2.7: Registrar CustomUser com CustomUserAdmin
+- [X] Tarefa 1.2 concluída
 
 #### Tarefa 1.3: Model de Profile
 
@@ -172,15 +172,15 @@
 
 **Subtarefas**:
 
-- [ ] 1.3.1: Abrir arquivo `profiles/models.py`
-- [ ] 1.3.2: Importar models e User (get_user_model)
-- [ ] 1.3.3: Criar classe Profile com campo OneToOneField para User
-- [ ] 1.3.4: Adicionar campo full_name (CharField, max_length=200, blank=True)
-- [ ] 1.3.5: Adicionar campo phone (CharField, max_length=20, blank=True)
-- [ ] 1.3.6: Adicionar campos created_at e updated_at
-- [ ] 1.3.7: Adicionar método __str__ retornando full_name ou email do usuário
-- [ ] 1.3.8: Adicionar Meta com verbose_name e verbose_name_plural
-- [ ] Tarefa 1.3 concluída
+- [X] 1.3.1: Abrir arquivo `profiles/models.py`
+- [X] 1.3.2: Importar models e User (get_user_model)
+- [X] 1.3.3: Criar classe Profile com campo OneToOneField para User
+- [X] 1.3.4: Adicionar campo full_name (CharField, max_length=200, blank=True)
+- [X] 1.3.5: Adicionar campo phone (CharField, max_length=20, blank=True)
+- [X] 1.3.6: Adicionar campos created_at e updated_at
+- [X] 1.3.7: Adicionar método __str__ retornando full_name ou email do usuário
+- [X] 1.3.8: Adicionar Meta com verbose_name e verbose_name_plural
+- [X] Tarefa 1.3 concluída
 
 #### Tarefa 1.4: Signal para Criação Automática de Profile
 
@@ -188,16 +188,16 @@
 
 **Subtarefas**:
 
-- [ ] 1.4.1: Criar arquivo `profiles/signals.py`
-- [ ] 1.4.2: Importar post_save signal e receiver decorator
-- [ ] 1.4.3: Importar User model (get_user_model)
-- [ ] 1.4.4: Importar Profile model
-- [ ] 1.4.5: Criar função create_profile com decorator @receiver(post_save, sender=User)
-- [ ] 1.4.6: Verificar if created e criar Profile.objects.create(user=instance)
-- [ ] 1.4.7: Abrir arquivo `profiles/apps.py`
-- [ ] 1.4.8: Override método ready() para importar signals
-- [ ] 1.4.9: Adicionar import de signals no método ready
-- [ ] Tarefa 1.4 concluída
+- [X] 1.4.1: Criar arquivo `profiles/signals.py`
+- [X] 1.4.2: Importar post_save signal e receiver decorator
+- [X] 1.4.3: Importar User model (get_user_model)
+- [X] 1.4.4: Importar Profile model
+- [X] 1.4.5: Criar função create_profile com decorator @receiver(post_save, sender=User)
+- [X] 1.4.6: Verificar if created e criar Profile.objects.create(user=instance)
+- [X] 1.4.7: Abrir arquivo `profiles/apps.py`
+- [X] 1.4.8: Override método ready() para importar signals
+- [X] 1.4.9: Adicionar import de signals no método ready
+- [X] Tarefa 1.4 concluída
 
 #### Tarefa 1.5: Configuração do Admin para Profile
 
@@ -205,13 +205,13 @@
 
 **Subtarefas**:
 
-- [ ] 1.5.1: Abrir arquivo `profiles/admin.py`
-- [ ] 1.5.2: Importar admin e Profile model
-- [ ] 1.5.3: Criar classe ProfileAdmin
-- [ ] 1.5.4: Configurar list_display com user email, full_name, phone
-- [ ] 1.5.5: Configurar search_fields com user email e full_name
-- [ ] 1.5.6: Registrar Profile com ProfileAdmin
-- [ ] Tarefa 1.5 concluída
+- [X] 1.5.1: Abrir arquivo `profiles/admin.py`
+- [X] 1.5.2: Importar admin e Profile model
+- [X] 1.5.3: Criar classe ProfileAdmin
+- [X] 1.5.4: Configurar list_display com user email, full_name, phone
+- [X] 1.5.5: Configurar search_fields com user email e full_name
+- [X] 1.5.6: Registrar Profile com ProfileAdmin
+- [X] Tarefa 1.5 concluída
 
 #### Tarefa 1.6: Migrations Iniciais
 
@@ -219,13 +219,13 @@
 
 **Subtarefas**:
 
-- [ ] 1.6.1: Executar: `python manage.py makemigrations users`
-- [ ] 1.6.2: Verificar arquivo de migration gerado
-- [ ] 1.6.3: Executar: `python manage.py makemigrations profiles`
-- [ ] 1.6.4: Verificar arquivo de migration gerado
-- [ ] 1.6.5: Executar: `python manage.py migrate`
-- [ ] 1.6.6: Verificar que tabelas foram criadas no db.sqlite3
-- [ ] Tarefa 1.6 concluída
+- [X] 1.6.1: Executar: `python manage.py makemigrations users`
+- [X] 1.6.2: Verificar arquivo de migration gerado
+- [X] 1.6.3: Executar: `python manage.py makemigrations profiles`
+- [X] 1.6.4: Verificar arquivo de migration gerado
+- [X] 1.6.5: Executar: `python manage.py migrate`
+- [X] 1.6.6: Verificar que tabelas foram criadas no db.sqlite3
+- [X] Tarefa 1.6 concluída
 
 #### Tarefa 1.7: Template Base
 
@@ -233,17 +233,17 @@
 
 **Subtarefas**:
 
-- [ ] 1.7.1: Criar arquivo `templates/base.html`
-- [ ] 1.7.2: Adicionar DOCTYPE e estrutura HTML5 básica
-- [ ] 1.7.3: Adicionar tag {% load static %} e {% load tailwind_tags %}
-- [ ] 1.7.4: Adicionar {% tailwind_css %} no head
-- [ ] 1.7.5: Configurar meta tags (charset, viewport)
-- [ ] 1.7.6: Adicionar link para Google Fonts (Inter)
-- [ ] 1.7.7: Adicionar classe bg-bg-primary ao body
-- [ ] 1.7.8: Criar bloco {% block title %}
-- [ ] 1.7.9: Criar bloco {% block content %}
-- [ ] 1.7.10: Adicionar estrutura de mensagens do Django com estilização
-- [ ] Tarefa 1.7 concluída
+- [X] 1.7.1: Criar arquivo `templates/base.html`
+- [X] 1.7.2: Adicionar DOCTYPE e estrutura HTML5 básica
+- [X] 1.7.3: Adicionar tag {% load static %} e {% load tailwind_tags %}
+- [X] 1.7.4: Adicionar {% tailwind_css %} no head
+- [X] 1.7.5: Configurar meta tags (charset, viewport)
+- [X] 1.7.6: Adicionar link para Google Fonts (Inter)
+- [X] 1.7.7: Adicionar classe bg-bg-primary ao body
+- [X] 1.7.8: Criar bloco {% block title %}
+- [X] 1.7.9: Criar bloco {% block content %}
+- [X] 1.7.10: Adicionar estrutura de mensagens do Django com estilização
+- [X] Tarefa 1.7 concluída
 
 #### Tarefa 1.8: View de Registro (Signup)
 
@@ -251,20 +251,20 @@
 
 **Subtarefas**:
 
-- [ ] 1.8.1: Criar arquivo `users/forms.py`
-- [ ] 1.8.2: Importar UserCreationForm e forms do Django
-- [ ] 1.8.3: Importar get_user_model
-- [ ] 1.8.4: Criar classe SignupForm herdando de UserCreationForm
-- [ ] 1.8.5: Adicionar campo email ao Meta.fields
-- [ ] 1.8.6: Configurar widgets com classes TailwindCSS
-- [ ] 1.8.7: Adicionar validação customizada para email único
-- [ ] 1.8.8: Abrir arquivo `users/views.py`
-- [ ] 1.8.9: Criar SignupView como CreateView
-- [ ] 1.8.10: Configurar form_class = SignupForm
-- [ ] 1.8.11: Configurar template_name = 'auth/signup.html'
-- [ ] 1.8.12: Configurar success_url para dashboard
-- [ ] 1.8.13: Override form_valid para fazer login automático após cadastro
-- [ ] Tarefa 1.8 concluída
+- [X] 1.8.1: Criar arquivo `users/forms.py`
+- [X] 1.8.2: Importar UserCreationForm e forms do Django
+- [X] 1.8.3: Importar get_user_model
+- [X] 1.8.4: Criar classe SignupForm herdando de UserCreationForm
+- [X] 1.8.5: Adicionar campo email ao Meta.fields
+- [X] 1.8.6: Configurar widgets com classes TailwindCSS
+- [X] 1.8.7: Adicionar validação customizada para email único
+- [X] 1.8.8: Abrir arquivo `users/views.py`
+- [X] 1.8.9: Criar SignupView como CreateView
+- [X] 1.8.10: Configurar form_class = SignupForm
+- [X] 1.8.11: Configurar template_name = 'auth/signup.html'
+- [X] 1.8.12: Configurar success_url para dashboard
+- [X] 1.8.13: Override form_valid para fazer login automático após cadastro
+- [X] Tarefa 1.8 concluída
 
 #### Tarefa 1.9: Template de Registro
 
@@ -272,19 +272,19 @@
 
 **Subtarefas**:
 
-- [ ] 1.9.1: Criar arquivo `templates/auth/signup.html`
-- [ ] 1.9.2: Extender base.html
-- [ ] 1.9.3: Adicionar título da página no block title
-- [ ] 1.9.4: Criar container centralizado com max-width
-- [ ] 1.9.5: Adicionar logo/nome Finanpy com gradiente
-- [ ] 1.9.6: Criar card com bg-bg-secondary e border
-- [ ] 1.9.7: Adicionar título "Criar Conta"
-- [ ] 1.9.8: Criar formulário com method POST e csrf_token
-- [ ] 1.9.9: Renderizar campos do form com classes TailwindCSS
-- [ ] 1.9.10: Adicionar botão de submit estilizado
-- [ ] 1.9.11: Adicionar link para página de login
-- [ ] 1.9.12: Adicionar tratamento de erros do formulário
-- [ ] Tarefa 1.9 concluída
+- [X] 1.9.1: Criar arquivo `templates/auth/signup.html`
+- [X] 1.9.2: Extender base.html
+- [X] 1.9.3: Adicionar título da página no block title
+- [X] 1.9.4: Criar container centralizado com max-width
+- [X] 1.9.5: Adicionar logo/nome Finanpy com gradiente
+- [X] 1.9.6: Criar card com bg-bg-secondary e border
+- [X] 1.9.7: Adicionar título "Criar Conta"
+- [X] 1.9.8: Criar formulário com method POST e csrf_token
+- [X] 1.9.9: Renderizar campos do form com classes TailwindCSS
+- [X] 1.9.10: Adicionar botão de submit estilizado
+- [X] 1.9.11: Adicionar link para página de login
+- [X] 1.9.12: Adicionar tratamento de erros do formulário
+- [X] Tarefa 1.9 concluída
 
 #### Tarefa 1.10: View de Login
 
